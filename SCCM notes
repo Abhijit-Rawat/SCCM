@@ -1,0 +1,42 @@
+	Ø 2004 - Waiting for maintenance  windows 
+
+	Ø 60012 - User defer installation 
+
+
+	Ø   Unmatched exit code (1603) is considered an execution failure : fatal error 
+
+
+Failing to download content
+Failed to download updates to the WUAgent datastore. Error = 0x80246002.
+	Ø Rename software distribution folder 
+	Ø Clear ccm cache   
+
+SCCM client not installed due to wmi issue 
+
+Sfc /scannow
+winmgmt /verifyrepository
+winmgmt /salvagerepository
+
+
+1.Open CMD in the administrator command prompt
+2.Navigate to C:\Program Files\Microsoft Policy Platform
+3. mofcomp ExtendedStatus.mof
+4. Retry the CM client installation from the SCCM console:
+
+From <https://www.reddit.com/r/SCCM/comments/g35ow2/software_center_installation_error_code_80041002/> 
+
+
+
+
+Software
+
+
+Wmalapdb21jr3\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{43DB520C-E8B3-426E-BA7C-38AA044FDDBF}
+
+
+
+
+\HKEY_LOCAL_MACHINE\SOFTWARE\wow64node\Microsoft\Windows\CurrentVersion\Uninstall\{43DB520C-E8B3-426E-BA7C-38AA044FDDBF}
+
+
+
